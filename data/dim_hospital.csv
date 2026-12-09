@@ -1,0 +1,21 @@
+HOSPITAL_ID,HOSPITAL_NAME,CITY,PROVINCE,SPECIALIZATION,HOSPITAL_LEVEL,CAPACITY_BEDS,OWNERSHIP_TYPE
+1,National Hospital of Sri Lanka,Colombo,Colombo,General,Tertiary,2500,Government
+2,Teaching Hospital Kandy,Kandy,Central,General,Tertiary,1800,Government
+3,Teaching Hospital Karapitiya,Galle,Southern,General,Tertiary,1600,Government
+4,Teaching Hospital Jaffna,Jaffna,Northern,General,Tertiary,1200,Government
+5,Base Hospital Kurunegala,Kurunegala,North Western,General,Secondary,800,Government
+6,Base Hospital Badulla,Badulla,Uva,General,Secondary,600,Government
+7,Base Hospital Trincomalee,Trincomalee,Eastern,General,Secondary,700,Government
+8,Apeksha Hospital Maharagama,Colombo,Western,Oncology,Tertiary,500,Government
+9,Lady Ridgeway Hospital,Colombo,Western,Pediatric,Tertiary,780,Government
+10,De Soysa Maternity Hospital,Colombo,Western,Maternity,Tertiary,400,Government
+11,Nawaloka Hospital,Colombo,Western,General,Tertiary,350,Private
+12,Asiri Central Hospital,Colombo,Western,General,Tertiary,300,Private
+13,Lanka Hospitals,Colombo,Western,General,Tertiary,280,Private
+14,District General Hospital Ratnapura,Ratnapura,Sabaragamuwa,General,Secondary,550,Government
+15,Base Hospital Anuradhapura,Anuradhapura,North Central,General,Secondary,900,Government
+16,Base Hospital Batticaloa,Batticaloa,Eastern,General,Secondary,650,Government
+17,District General Hospital Matara,Matara,Southern,General,Secondary,500,Government
+18,Base Hospital Ampara,Ampara,Eastern,General,Secondary,480,Government
+19,District General Hospital Polonnaruwa,Polonnaruwa,North Central,General,Secondary,420,Government
+20,Asiri Surgical Hospital,Colombo,Western,Surgical,Tertiary,200,Private

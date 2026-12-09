@@ -1,0 +1,31 @@
+DISEASE_ID,DISEASE_NAME,ICD_CODE,DISEASE_CATEGORY,SEVERITY_LEVEL,TRANSMISSION_MODE
+1,Dengue Fever,A90,Infectious Disease,High,Mosquito-borne
+2,Typhoid Fever,A01,Infectious Disease,Medium,Water-borne
+3,Leptospirosis,A27,Infectious Disease,High,Animal contact
+4,COVID-19,U07,Respiratory,High,Airborne
+5,Tuberculosis,A15,Respiratory,High,Airborne
+6,Asthma,J45,Respiratory,Medium,Environmental
+7,Pneumonia,J18,Respiratory,High,Airborne
+8,Diabetes Mellitus,E11,Non-Communicable,Medium,Lifestyle
+9,Hypertension,I10,Non-Communicable,Medium,Lifestyle
+10,Ischemic Heart Disease,I25,Non-Communicable,High,Lifestyle
+11,Stroke,I64,Non-Communicable,Critical,Vascular
+12,Chronic Kidney Disease,N18,Non-Communicable,High,Lifestyle
+13,Cancer - Breast,C50,Oncology,High,Genetic/Lifestyle
+14,Cancer - Lung,C34,Oncology,Critical,Lifestyle
+15,Cancer - Colorectal,C18,Oncology,High,Lifestyle
+16,Malaria,B54,Infectious Disease,Medium,Mosquito-borne
+17,Cholera,A00,Infectious Disease,High,Water-borne
+18,Appendicitis,K37,Surgical,High,Acute
+19,Road Traffic Accident,V99,Trauma,Critical,Accident
+20,Fracture - Long Bone,S72,Trauma,Medium,Accident
+21,Gastroenteritis,A09,Gastrointestinal,Low,Food-borne
+22,Liver Cirrhosis,K74,Gastrointestinal,High,Alcohol/Viral
+23,Hepatitis B,B16,Infectious Disease,High,Blood-borne
+24,Hepatitis C,B17,Infectious Disease,High,Blood-borne
+25,Anemia,D64,Blood Disorder,Medium,Nutritional
+26,Mental Health - Depression,F32,Mental Health,Medium,Psychological
+27,Mental Health - Schizophrenia,F20,Mental Health,High,Neurological
+28,Epilepsy,G40,Neurological,Medium,Neurological
+29,Sepsis,A41,Infectious Disease,Critical,Systemic
+30,Dengue Hemorrhagic Fever,A91,Infectious Disease,Critical,Mosquito-borne
